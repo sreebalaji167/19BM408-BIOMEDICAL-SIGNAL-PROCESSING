@@ -51,8 +51,12 @@ Twiddle factors are applied after subtraction
 6)Stop the program
 
 # MATLAB CODE :
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b095945f-8bc2-4162-8072-65c5e4afeb47" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/a30f6760-af48-4f17-88e0-e2c2e2f4dc83" />
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/dcc456dc-17aa-4ec3-8c57-91291a65c576" />
 
 # OUTPUT GRAPH :
+<img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/b12793e2-34c6-4b41-8e5f-e83fa4eea40b" />
 
 # RESULT :
 Thus, the Fast Fourier Transform of the given discrete-time signal was successfully computed using the Radix-2 Decimation-in-Frequency (DIF) FFT algorithm in MATLAB.
